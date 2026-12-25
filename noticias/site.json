@@ -1,0 +1,15 @@
+{
+ "nome": "Observatório da Política em Betim",
+ "url": "https://andredpadua.github.io/observatorio-da-politica-em-betim/",
+ "de": "de Betim",
+ "dados": "CIDADE",
+ "materia": "https://sapl.betim.mg.leg.br/materia/",
+ "veto": "do prefeito",
+ "retirar": true,
+ "ilustracao": "Ilustração de Betim",
+ "escuro": [
+  696,
+  912
+ ],
+ "largura": 1200
+}
