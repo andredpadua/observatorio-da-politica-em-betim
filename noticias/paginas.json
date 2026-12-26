@@ -261,12 +261,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 6,6 milhões em compras, quase tudo em obras",
-   "resumo": "Foram 22 licitações e contratações de 4/11 a 24/12. A maior é a requalificação da Rua do Rosário, no circuito turístico. Uma praça no Granja Verde também está em disputa.",
+   "resumo": "Foram 22 licitações e contratações de 6/11 a 26/12. A maior é a requalificação da Rua do Rosário, no circuito turístico. Uma praça no Granja Verde também está em disputa.",
    "porque": "O volume é pequeno para uma cidade com R$ 4 bilhões de orçamento. Seis processos não informam o valor.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18715391000196",
    "docs": [],
-   "data": "2026-12-24"
+   "data": "2026-12-26"
   },
   "previa": "1-fdxamb",
   "fatos": []
@@ -293,5 +293,146 @@
     "url": "https://www.otempobetim.com.br/politica/2026/10/2/nova-eleicao-da-mesa-diretora-da-camara-municipal-de-betim-confirma-tiago-santana-como-presidente"
    }
   ]
+ },
+ {
+  "endereco": "represa-fica-fechada-para-lazer-nas-festas",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Represa fica fechada para lazer nas festas",
+   "resumo": "O decreto vale de 24/12 a 3/1 e proíbe banho, pesca, barcos, acampamento, som e fogos na orla. Quem mora no entorno circula normalmente.",
+   "angulo": "A represa abastece a Grande BH, e o fechamento também evita afogamentos. Denúncias: Guarda Municipal, no 153, ou PM, no 190.",
+   "fonte": "Prefeitura de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15961/betim-restringe-atividades-na-represa-vargem-das-flores-para-garantir-seguranca-durante-as-festas-de-fim-de-ano",
+   "data": "2026-12-25",
+   "img": "https://www.betim.mg.gov.br/fotos/af851f6ec855b289b51b2ee226d8d065.jpg",
+   "credito": "Prefeitura de Betim"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-03",
+    "texto": "Fim da proibição de lazer na represa Vargem das Flores.",
+    "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15961/betim-restringe-atividades-na-represa-vargem-das-flores-para-garantir-seguranca-durante-as-festas-de-fim-de-ano"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-25",
+    "texto": "Represa Vargem das Flores fechada",
+    "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15961/betim-restringe-atividades-na-represa-vargem-das-flores-para-garantir-seguranca-durante-as-festas-de-fim-de-ano"
+   }
+  ],
+  "previa": "1-1rtq60u"
+ },
+ {
+  "endereco": "guanabara-e-kennedy-ficam-sem-agua-desde-a-noite-do-dia-23",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Guanabara e Kennedy ficam sem água desde a noite do dia 23",
+   "resumo": "Uma moradora com bebê de dez meses contou que precisou comprar galões. A Copasa informou que mandaria uma equipe ao local em 25/12, sem explicar a causa.",
+   "angulo": "A falta coincidiu com a onda de calor. Protocolo anotado ajuda a cobrar resposta na agência reguladora.",
+   "fonte": "O Tempo Betim",
+   "url": "https://www.otempobetim.com.br/cidades/2026/12/25/moradores-dos-bairros-guanabara-e-kennedy-em-betim-relatam-estar-sem-agua-ha-quase-dois-dias",
+   "data": "2026-12-25"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-1k3ixui"
+ },
+ {
+  "endereco": "divida-com-a-prefeitura-tem-desconto-so-ate-31-de-dezembro",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Dívida com a Prefeitura tem desconto só até 31 de dezembro",
+   "resumo": "O Regulariza Betim corta 60% dos juros e multas à vista, ou de 40% a 10% em até 36 parcelas. O valor principal não muda.",
+   "angulo": "É preciso estar em dia com o IPTU de 2026. A adesão é presencial, na Dívida Ativa, no Centro Administrativo.",
+   "fonte": "Portal Agita",
+   "url": "https://portalagita.com.br/regulariza-betim-oferece-descontos-de-ate-60-em-juros-e-multas-para-quitar-dividas-com-o-municipio/",
+   "data": "2026-11-23"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-31",
+    "texto": "Último dia para aderir ao Regulariza Betim, com desconto em juros e multas.",
+    "url": "https://portalagita.com.br/regulariza-betim-oferece-descontos-de-ate-60-em-juros-e-multas-para-quitar-dividas-com-o-municipio/"
+   }
+  ],
+  "previa": "1-2io9tb"
+ },
+ {
+  "endereco": "ambulantes-ganham-30-anos-de-uso-do-camelodromo",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Ambulantes ganham 30 anos de uso do camelódromo",
+   "resumo": "A lei cede à associação da categoria o terreno de 1.614 m² na Rua Amin Fares Debian, no Centro, avaliado em R$ 5,3 milhões. Cerca de 120 famílias trabalham ali.",
+   "angulo": "A associação paga impostos e manutenção. Se descumprir as regras, o imóvel volta para a cidade.",
+   "fonte": "O Tempo Betim",
+   "url": "https://www.otempobetim.com.br/politica/2026/12/22/lei-em-betim-autoriza-concessao-de-imovel-publico-a-ambulantes-por-30-anos",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-22",
+    "texto": "Camelódromo cedido por 30 anos",
+    "url": "https://www.otempobetim.com.br/politica/2026/12/22/lei-em-betim-autoriza-concessao-de-imovel-publico-a-ambulantes-por-30-anos"
+   }
+  ],
+  "previa": "1-k84k4k"
+ },
+ {
+  "endereco": "instituto-de-previdencia-segue-sem-novos-emprestimos-a-servidores",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Instituto de previdência segue sem novos empréstimos a servidores",
+   "resumo": "O Ipremb prorrogou a suspensão por mais 30 dias. Os consignados já somam 4,7% do patrimônio, perto do limite legal de 5%.",
+   "angulo": "A trava protege o dinheiro das aposentadorias. Contratos já assinados não mudam.",
+   "fonte": "O Tempo Betim",
+   "url": "https://www.otempobetim.com.br/politica/2026/12/21/ipremb-volta-a-prorrogar-suspensao-de-novos-consignados-por-30-dias",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-1n4cex0"
+ },
+ {
+  "endereco": "camara-adota-processo-eletronico-e-abre-memorial-na-internet",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Câmara adota processo eletrônico e abre memorial na internet",
+   "resumo": "O anúncio foi feito na última reunião de Leo Contador como presidente. O sistema SEI vem de convênio com a Assembleia de Minas.",
+   "angulo": "Falta a data em que o cidadão poderá acompanhar os processos por ele. Tiago Santana assume a presidência em 1º de janeiro.",
+   "fonte": "Portal Agita",
+   "url": "https://portalagita.com.br/leo-contador-se-despede-da-presidencia-anuncia-implantacao-do-sei-e-lanca-memorial-da-camara-de-betim/",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-lxyios"
+ },
+ {
+  "endereco": "pedido-a-prefeitura-pode-ser-aberto-pela-internet",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Pedido à Prefeitura pode ser aberto pela internet",
+   "resumo": "O morador entra no SEI Betim com a conta Gov.br, anexa os documentos e acompanha o andamento, sem ir ao atendimento presencial.",
+   "angulo": "Guarde o número gerado no fim: é ele que permite consultar o processo.",
+   "fonte": "Real Publicação",
+   "url": "https://realpublicacao.com/2026/12/23/betim-processos-prefeitura-internet/",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-rn9c0l"
  }
 ]
