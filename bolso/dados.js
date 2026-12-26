@@ -12,6 +12,7 @@ const BOLSO = {
   {"rotulo": "Gasolina comum, o litro", "valor": "R$ 6,27", "detalhe": "Preço médio em 10 postos, de R$ 5,95 a R$ 6,49. O etanol sai em média por R$ 4,41.", "fonte": "ANP, via Atlas Público", "url": "https://atlaspublico.com.br/infograficos/precos-do-combustivel/mg/betim", "periodo": "17/12/2026"}
  ],
  "agenda": [
+  {"data": "2026-12-31", "rotulo": "31 dez 2026", "evento": "Último dia para aderir ao Regulariza Betim, com até 60% de desconto em juros e multas de dívidas com a cidade.", "fonte": "Portal Agita", "url": "https://portalagita.com.br/regulariza-betim-oferece-descontos-de-ate-60-em-juros-e-multas-para-quitar-dividas-com-o-municipio/"},
   {"data": "2027-01-04", "rotulo": "4 jan 2027", "evento": "Bancos começam a aceitar o pagamento do IPVA 2027.", "fonte": "SEF-MG", "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/"},
   {"data": "2027-01-22", "rotulo": "22 jan 2027", "evento": "Conta de água e esgoto da Copasa sobe 7,74%, em média.", "fonte": "Arsae-MG", "url": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/09/243_2026_aprova_reajuste_anual_copasa_2026_2027.pdf"},
   {"data": "2027-02-15", "rotulo": "15 fev 2027", "evento": "Começam os vencimentos do IPVA 2027, pelo final da placa, em cota única ou três parcelas.", "fonte": "SEF-MG", "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/"}
