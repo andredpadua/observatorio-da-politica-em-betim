@@ -261,12 +261,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 6,6 milhões em compras, quase tudo em obras",
-   "resumo": "Foram 22 licitações e contratações de 6/11 a 26/12. A maior é a requalificação da Rua do Rosário, no circuito turístico. Uma praça no Granja Verde também está em disputa.",
+   "resumo": "Foram 22 licitações e contratações de 7/11 a 27/12. A maior é a requalificação da Rua do Rosário, no circuito turístico. Uma praça no Granja Verde também está em disputa.",
    "porque": "O volume é pequeno para uma cidade com R$ 4 bilhões de orçamento. Seis processos não informam o valor.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18715391000196",
    "docs": [],
-   "data": "2026-12-26"
+   "data": "2026-12-27"
   },
   "previa": "1-fdxamb",
   "fatos": []
@@ -466,5 +466,85 @@
   "edicao_de": "2026-12-26",
   "fatos": [],
   "previa": "1-921n3h"
+ },
+ {
+  "endereco": "vila-bemge-duas-familias-vao-para-o-auxilio-habitacional",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Vila Bemge: duas famílias vão para o auxílio habitacional",
+   "resumo": "A Defesa Civil avalia quatro casas da Rua Botumirim. Duas terão interdição total, por risco na estrutura, e duas podem ter interdição parcial. Uma nova vistoria está marcada para segunda, 28.",
+   "angulo": "A causa segue em apuração. Os bombeiros suspeitam de material descartado do lado de fora do galpão, sem prova até agora. Uma moradora fala em ato proposital.",
+   "fonte": "O Tempo Betim",
+   "url": "https://www.otempobetim.com.br/cidades/2026/12/26/nao-foi-acidente-foi-covardia-mesmo-diz-moradora-que-teve-a-casa-atingida-por-incendio-em-galpao",
+   "data": "2026-12-26",
+   "img": "https://www.otempobetim.com.br/content/dam/otempo/editorias/cidades%20-%20betim/2026/12/26/cidades%20-%20betim-betim-corpo_de_bombeiros-incendio-1798308351.png",
+   "credito": "O Tempo Betim"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-28",
+    "texto": "Nova vistoria da Defesa Civil nas casas atingidas pelo incêndio no Vila Bemge.",
+    "url": "https://www.otempobetim.com.br/cidades/2026/12/26/nao-foi-acidente-foi-covardia-mesmo-diz-moradora-que-teve-a-casa-atingida-por-incendio-em-galpao"
+   }
+  ],
+  "previa": "1-hjt2wf"
+ },
+ {
+  "endereco": "transporte-e-passe-escolar-pedido-abre-hoje-pela-internet",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Transporte e passe escolar: pedido abre hoje, pela internet",
+   "resumo": "Vai até 15 de janeiro, em semed.betim.mg.gov.br. Vale para aluno da rede pública que mora em Betim, tem renda familiar de até quatro salários mínimos e não conseguiu vaga a até 2 km de casa.",
+   "angulo": "Quem já usa também precisa renovar. Dúvidas: (31) 3532-0389 e (31) 3531-2891.",
+   "fonte": "Real Publicação",
+   "url": "https://realpublicacao.com/2026/12/23/passe-escolar-online-betim/",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-px1hrf"
+ },
+ {
+  "endereco": "lojas-de-betim-deixam-de-abrir-aos-sabados",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Lojas de Betim deixam de abrir aos sábados",
+   "resumo": "Comerciantes atribuem a mudança à escala 5x2, em vigor no país desde o dia 16. A associação de lojistas estima custo de 7% a 8% maior.",
+   "angulo": "A lei garante dois dias de descanso e não obriga a fechar no sábado: a loja pode fazer revezamento.",
+   "fonte": "O Tempo Betim",
+   "url": "https://www.otempobetim.com.br/cidades/2026/12/24/nova-escala-de-trabalho-leva-comercios-de-betim-a-fechar-aos-sabados",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-1jh0zbr"
+ },
+ {
+  "endereco": "camara-nao-abre-de-segunda-a-quarta",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Câmara não abre de segunda a quarta",
+   "resumo": "Os dias 28, 29 e 30 de dezembro são ponto facultativo. As reuniões de votação voltam em 2 de fevereiro.",
+   "angulo": "No recesso, só as reuniões param. Gabinetes e setores atendem nos demais dias úteis.",
+   "fonte": "Câmara de Betim",
+   "url": "https://www.camarabetim.mg.gov.br/Not%C3%ADcias/Detalhes%20da%20not%C3%ADcia/14715",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-02-02",
+    "texto": "A Câmara volta do recesso.",
+    "url": "https://www.camarabetim.mg.gov.br/Not%C3%ADcias/Detalhes%20da%20not%C3%ADcia/14715"
+   }
+  ],
+  "previa": "1-1fdtwbu"
  }
 ]
