@@ -261,12 +261,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 6,6 milhões em compras, quase tudo em obras",
-   "resumo": "Foram 22 licitações e contratações de 7/11 a 27/12. A maior é a requalificação da Rua do Rosário, no circuito turístico. Uma praça no Granja Verde também está em disputa.",
+   "resumo": "Foram 22 licitações e contratações de 8/11 a 28/12. A maior é a requalificação da Rua do Rosário, no circuito turístico. Uma praça no Granja Verde também está em disputa.",
    "porque": "O volume é pequeno para uma cidade com R$ 4 bilhões de orçamento. Seis processos não informam o valor.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18715391000196",
    "docs": [],
-   "data": "2026-12-27"
+   "data": "2026-12-28"
   },
   "previa": "1-fdxamb",
   "fatos": []
@@ -578,5 +578,83 @@
   "edicao_de": "2026-12-27",
   "fatos": [],
   "previa": "1-1rzlnzd"
+ },
+ {
+  "endereco": "contorno-de-betim-tem-obras-no-asfalto-ate-quarta",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Contorno de Betim tem obras no asfalto até quarta",
+   "resumo": "A concessionária faz reparos e tapa-buracos na Fernão Dias de hoje a 30/12, de dia e à noite, com interdições pontuais. No Contorno, a troca do asfalto é no sentido Belo Horizonte.",
+   "angulo": "Hoje é também o dia de retorno do Natal na rodovia. O atendimento é no 0800 283 0381.",
+   "fonte": "Portal Agita",
+   "url": "https://portalagita.com.br/obras-na-br-381-provocam-alteracoes-no-transito-em-betim-e-outros-trechos-ate-o-fim-de-dezembro/",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-30",
+    "texto": "Último dia das obras de asfalto no Contorno de Betim nesta semana.",
+    "url": "https://portalagita.com.br/obras-na-br-381-provocam-alteracoes-no-transito-em-betim-e-outros-trechos-ate-o-fim-de-dezembro/"
+   }
+  ],
+  "previa": "1-1urpfwh"
+ },
+ {
+  "endereco": "betim-fica-sem-chuva-ate-sexta-com-calor-de-ate-35c",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Betim fica sem chuva até sexta, com calor de até 35°C",
+   "resumo": "O alerta vermelho do Inmet vale até 23h59 de amanhã. A previsão é de 35°C hoje, 34°C amanhã e 34°C no dia 31.",
+   "angulo": "A umidade pode cair a 29% na tarde da véspera do Ano-Novo.",
+   "fonte": "O Tempo Betim",
+   "url": "https://www.otempobetim.com.br/cidades/2026/12/27/betim-tera-semana-de-calor-intenso-sem-previsao-de-chuva-e-com-alerta-vermelho-do-inmet",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-wplaf0"
+ },
+ {
+  "endereco": "multa-do-detran-mg-chega-pelo-celular-a-partir-de-1-1",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Multa do Detran-MG chega pelo celular a partir de 1º/1",
+   "resumo": "Quem usa o aplicativo CNH do Brasil passa a receber os avisos por lá, sem pedir. Quem não tem cadastro continua recebendo carta. Dá para voltar ao papel no próprio aplicativo.",
+   "angulo": "Vale abrir o aplicativo com frequência, para não perder prazo de defesa. Quem reconhece a infração e desiste de recorrer paga com 40% de desconto.",
+   "fonte": "Portal Agita",
+   "url": "https://portalagita.com.br/notificacoes-de-multas-de-transito-do-detran-mg-serao-digitais-a-partir-de-janeiro-de-2027/",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-1m0fenl"
+ },
+ {
+  "endereco": "folia-de-reis-abre-renovacao-do-titulo-de-patrimonio",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Folia de Reis abre renovação do título de patrimônio",
+   "resumo": "O grupo do Santo Afonso se apresenta amanhã, às 19h30, na Casa da Cultura, com entrada gratuita. A noite marca o início da revalidação do registro, que é de 2011.",
+   "angulo": "O título garante ações de proteção à tradição, segundo a Prefeitura.",
+   "fonte": "Prefeitura de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15957/casa-da-cultura-recebe-folia-de-reis-do-bairro-santo-afonso-e-lanca-revalidacao-do-registro-como-patrimonio-cultural-na-terca-feira-29/",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-29",
+    "texto": "Folia de Reis do Santo Afonso na Casa da Cultura, às 19h30.",
+    "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15957/casa-da-cultura-recebe-folia-de-reis-do-bairro-santo-afonso-e-lanca-revalidacao-do-registro-como-patrimonio-cultural-na-terca-feira-29/"
+   }
+  ],
+  "previa": "1-17sz4em"
  }
 ]
