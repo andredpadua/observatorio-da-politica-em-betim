@@ -261,12 +261,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 6,6 milhões em compras, quase tudo em obras",
-   "resumo": "Foram 22 licitações e contratações de 8/11 a 28/12. A maior é a requalificação da Rua do Rosário, no circuito turístico. Uma praça no Granja Verde também está em disputa.",
+   "resumo": "Foram 22 licitações e contratações de 9/11 a 29/12. A maior é a requalificação da Rua do Rosário, no circuito turístico. Uma praça no Granja Verde também está em disputa.",
    "porque": "O volume é pequeno para uma cidade com R$ 4 bilhões de orçamento. Seis processos não informam o valor.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18715391000196",
    "docs": [],
-   "data": "2026-12-28"
+   "data": "2026-12-29"
   },
   "previa": "1-fdxamb",
   "fatos": []
@@ -656,5 +656,99 @@
    }
   ],
   "previa": "1-17sz4em"
+ },
+ {
+  "endereco": "356-aprovados-na-educacao-serao-chamados-em-janeiro",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "356 aprovados na Educação serão chamados em janeiro",
+   "resumo": "A convocação sai na primeira semana do mês, com prioridade para professores, pedagogos e técnicos. São mais de 600 vagas, em duas etapas.",
+   "angulo": "O um terço de férias dos servidores da Educação passa a ser pago conforme o período de descanso de cada um, e não mais adiantado.",
+   "fonte": "Portal Agita",
+   "url": "https://portalagita.com.br/betim-anuncia-convocacao-de-356-aprovados-no-concurso-da-educacao-e-reducao-da-divida-previdenciaria/",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-28",
+    "texto": "356 convocados na Educação",
+    "url": "https://portalagita.com.br/betim-anuncia-convocacao-de-356-aprovados-no-concurso-da-educacao-e-reducao-da-divida-previdenciaria/"
+   }
+  ],
+  "previa": "1-1ujha8m"
+ },
+ {
+  "endereco": "prefeito-anuncia-corte-em-parte-da-divida-da-previdencia",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Prefeito anuncia corte em parte da dívida da previdência",
+   "resumo": "Heron Guimarães (União) diz que três dos seis parcelamentos caíram mais de 50%, depois de negociação com o Ministério da Previdência.",
+   "angulo": "O anúncio, feito em vídeo, não traz os valores. Eles mostram quanto sobra no orçamento.",
+   "fonte": "Portal Agita",
+   "url": "https://portalagita.com.br/betim-anuncia-convocacao-de-356-aprovados-no-concurso-da-educacao-e-reducao-da-divida-previdenciaria/#previdencia",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-1ghbk3p"
+ },
+ {
+  "endereco": "onibus-para-bh-e-contagem-sobe-7-88-em-9-de-janeiro",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ônibus para BH e Contagem sobe 7,88% em 9 de janeiro",
+   "resumo": "O reajuste das linhas metropolitanas foi definido pelo governo do estado.",
+   "angulo": "Na passagem de R$ 13,95, a mais cara entre Betim e as duas cidades, são cerca de R$ 1,10 a mais por viagem, no cálculo do observatório.",
+   "fonte": "Diário do Transporte",
+   "url": "https://diariodotransporte.com.br/2026/12/29/onibus-metropolitanos-da-grande-bh-terao-reajuste-de-788-em-janeiro-tarifa-chega-a-r-6735/",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-09",
+    "texto": "Passagens dos ônibus metropolitanos sobem 7,88%.",
+    "url": "https://diariodotransporte.com.br/2026/12/29/onibus-metropolitanos-da-grande-bh-terao-reajuste-de-788-em-janeiro-tarifa-chega-a-r-6735/"
+   }
+  ],
+  "previa": "1-13nu3qk"
+ },
+ {
+  "endereco": "rodoanel-pode-ter-licenca-analisada-por-trecho",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Rodoanel pode ter licença analisada por trecho",
+   "resumo": "O presidente do TRF-6 liberou o estado para avaliar as Alças Norte e Oeste antes do fim da consulta às comunidades tradicionais. Obras irreversíveis seguem proibidas.",
+   "angulo": "Betim está no traçado. Há conciliação marcada para 12 de janeiro.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/politica/2026/12/28/presidente-do-trf-6-derruba-sentenca-e-libera-licenciamento-a-trechos-do-rodoanel-sob-ressalvas",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-1hn2225"
+ },
+ {
+  "endereco": "fernao-dias-saida-para-o-feriado-e-mais-cheia-amanha",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Fernão Dias: saída para o feriado é mais cheia amanhã",
+   "resumo": "A concessionária espera 250 mil veículos na quarta, com pico das 6h às 12h e das 15h às 19h. A volta pesa no domingo, das 8h às 17h, e na segunda, das 6h às 17h.",
+   "angulo": "Obras que fecham faixa ficam suspensas nos horários de maior movimento.",
+   "fonte": "Por Dentro de Minas",
+   "url": "https://pordentrodeminas.com.br/noticias/gerais/2026/12/rodovia-fernao-dias-natal-ano-novo-dias-horarios-maior-movimento/",
+   "data": "2026-12-18"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-16hmccr"
  }
 ]
