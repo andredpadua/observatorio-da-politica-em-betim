@@ -750,5 +750,139 @@
   "edicao_de": "2026-12-29",
   "fatos": [],
   "previa": "1-16hmccr"
+ },
+ {
+  "endereco": "iptu-taxas-e-multas-sobem-5-08-em-janeiro",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "IPTU, taxas e multas sobem 5,08% em janeiro",
+   "resumo": "O Decreto 54.467 corrige pela inflação os tributos, as multas e os preços cobrados pela Prefeitura. Vale a partir de 1º de janeiro.",
+   "angulo": "Uma conta de R$ 1.000 passa a R$ 1.050,80 (cálculo do observatório). O calendário e o desconto do IPTU 2027 ainda não saíram.",
+   "fonte": "Órgão Oficial de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4188",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-01",
+    "texto": "IPTU, taxas e multas municipais passam a ser corrigidos em 5,08%.",
+    "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4188"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-29",
+    "texto": "Correção de 5,08% em 2027",
+    "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4188"
+   }
+  ],
+  "previa": "1-1ohdjwl"
+ },
+ {
+  "endereco": "contrato-das-upas-norte-e-alterosas-tem-corte-de-r-1-4-milhao",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Contrato das UPAs Norte e Alterosas tem corte de R$ 1,4 milhão",
+   "resumo": "O novo aditivo com o Imodernizar soma R$ 35,3 milhões, de 1º de janeiro a 31 de agosto de 2027. A Norte fica com R$ 18,9 milhões, e a Alterosas, com R$ 16,4 milhões.",
+   "angulo": "Dá cerca de R$ 4,4 milhões por mês para as duas unidades (cálculo do observatório). O tempo de espera vai mostrar se o corte chega ao paciente.",
+   "fonte": "Órgão Oficial de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4187#upas",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-1vf940y"
+ },
+ {
+  "endereco": "r-400-mil-em-alimentos-para-familias-warao-sem-licitacao",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "R$ 400 mil em alimentos para famílias Warao, sem licitação",
+   "resumo": "A compra emergencial inclui 115 mil ovos, 11.650 frangos inteiros, 8 mil coxas de frango, farinha e tapioca.",
+   "angulo": "A lei permite dispensar a disputa em emergência. É a terceira maior compra publicada pela Prefeitura desde 10 de novembro.",
+   "fonte": "Portal Nacional de Contratações Públicas",
+   "url": "https://pncp.gov.br/app/editais/18715391000196/2026/357",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-gvo2l9"
+ },
+ {
+  "endereco": "betim-tera-12-feriados-e-11-pontos-facultativos-em-2027",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Betim terá 12 feriados e 11 pontos facultativos em 2027",
+   "resumo": "O calendário inclui o feriado da padroeira, em 16 de julho, e ponto facultativo de 8 a 10 de fevereiro, no Carnaval.",
+   "angulo": "No ponto facultativo, só param as repartições públicas. Comércio e empresas decidem se abrem.",
+   "fonte": "Órgão Oficial de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4188#feriados",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-29",
+    "texto": "Feriados de 2027",
+    "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4188#feriados"
+   }
+  ],
+  "previa": "1-hdfyn4"
+ },
+ {
+  "endereco": "centro-materno-infantil-chega-a-cinco-anos-com-24-mil-partos",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Centro Materno Infantil chega a cinco anos com 24 mil partos",
+   "resumo": "A maternidade atende pacientes de Betim e de outros 12 municípios. Ela renovou há pouco o título Hospital Amigo da Criança, do Ministério da Saúde.",
+   "angulo": "São em média mais de 13 partos por dia (cálculo do observatório).",
+   "fonte": "Prefeitura de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15962/centro-materno-infantil-de-betim-completa-cinco-anos-com-mais-de-24-mil-partos-realizados/",
+   "data": "2026-12-29",
+   "img": "https://www.betim.mg.gov.br/fotos/b9fc42f9ebdac02d27d314aa73667a73.jpg",
+   "credito": "Prefeitura de Betim"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-1dh5f71"
+ },
+ {
+  "endereco": "emenda-paga-estudo-sobre-pessoas-com-cancer",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Emenda paga estudo sobre pessoas com câncer",
+   "resumo": "A ORCCA vai receber R$ 581,3 mil para fazer, em 12 meses, um diagnóstico de quem tem câncer na cidade. O dinheiro vem de emenda de Klebinho Rezende.",
+   "angulo": "O resultado pode mostrar onde faltam exame e tratamento.",
+   "fonte": "Órgão Oficial de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4187#orcca",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-1x42stz"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-7-2-milhoes-em-compras-tres-quartos",
+  "publicada": "2026-12-30",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 7,2 milhões em compras, três quartos em obras",
+   "resumo": "Foram 24 licitações e contratações de 10/11 a 30/12. A maior é a requalificação da Rua do Rosário, no circuito turístico. A novidade é a compra emergencial de alimentos para famílias Warao.",
+   "porque": "O volume é pequeno para uma cidade com R$ 4 bilhões de orçamento. Seis processos não informam o valor.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18715391000196",
+   "docs": [],
+   "data": "2026-12-30"
+  },
+  "fatos": [],
+  "previa": "1-2hsmvf"
  }
 ]
