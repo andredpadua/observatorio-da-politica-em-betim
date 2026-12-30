@@ -884,5 +884,65 @@
   },
   "fatos": [],
   "previa": "1-2hsmvf"
+ },
+ {
+  "endereco": "telefone-desatualizado-no-posto-pode-tirar-paciente-da-fila",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Telefone desatualizado no posto pode tirar paciente da fila",
+   "resumo": "Consultas e exames serão avisados por WhatsApp e ligação. Quem não for encontrado pode perder a vaga, sair da fila e ter de fazer o pedido de novo.",
+   "angulo": "Para atualizar, leve à sua UBS documento com foto, CPF, cartão do SUS e comprovante de endereço. Os postos reabrem na segunda, 4 de janeiro.",
+   "fonte": "Prefeitura de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15965/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Cadastro nas UBSs",
+    "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15965/"
+   }
+  ],
+  "previa": "1-1jfznvn"
+ },
+ {
+  "endereco": "o-que-abre-e-fecha-em-betim-no-ano-novo",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "O que abre e fecha em Betim no Ano-Novo",
+   "resumo": "Postos, Cras e Restaurantes Populares fecham na quinta, 31, e na sexta, 1º. UPAs, Samu, Hospital Regional e Centro Materno-Infantil atendem 24 horas. O Mercado Central abre na quinta e fecha na sexta.",
+   "angulo": "O ônibus municipal roda com horário de sábado na quinta e de domingo na sexta. A coleta seletiva para nos dois dias, e a de lixo comum segue o calendário de cada bairro.",
+   "fonte": "Prefeitura de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15963/",
+   "data": "2026-12-30",
+   "img": "https://www.betim.mg.gov.br/fotos/ea52315f6eef5910efa97feb359c2970.jpg",
+   "credito": "Prefeitura de Betim"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-31",
+    "texto": "Postos de saúde e Restaurantes Populares fecham até 3 de janeiro. Ônibus municipal com horário de sábado.",
+    "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15963/"
+   },
+   {
+    "tipo": "agenda",
+    "data": "2027-01-04",
+    "texto": "Postos de saúde, Cras e repartições reabrem.",
+    "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15963/"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Serviços no Ano-Novo",
+    "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15963/"
+   }
+  ],
+  "previa": "1-1jhcqee"
  }
 ]
