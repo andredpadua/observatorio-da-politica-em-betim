@@ -4,7 +4,7 @@
 const BOLSO = {
  "lead": "Ônibus, IPTU, taxa de lixo, água e combustível na cidade, e o que muda em 2027.",
  "numeros": [
-  {"rotulo": "Passagem de ônibus", "valor": "R$ 6,25", "detalhe": "Tarifa das linhas diametrais e radiais. As circulares custam R$ 3,15.", "fonte": "O Tempo Betim", "url": "https://www.otempobetim.com.br/cidades/2025/12/30/tarifas-de-onibus-em-betim-ficam-mais-caras-a-partir-de-1-de-janeiro-de-2026", "periodo": "Desde 1º/1/2026"},
+  {"rotulo": "Passagem de ônibus", "valor": "R$ 6,25", "detalhe": "Tarifa das linhas diametrais e radiais, que sobe para R$ 6,75 em 1º de janeiro. As circulares custam R$ 3,15.", "fonte": "O Tempo Betim", "url": "https://www.otempobetim.com.br/cidades/2025/12/30/tarifas-de-onibus-em-betim-ficam-mais-caras-a-partir-de-1-de-janeiro-de-2026", "periodo": "Até 31/12/2026"},
   {"rotulo": "Ônibus de Betim para BH e Contagem", "valor": "a partir de R$ 9,65", "detalhe": "As linhas metropolitanas vão até R$ 13,95, conforme o trajeto.", "fonte": "O Tempo Betim", "url": "https://www.otempobetim.com.br/cidades/2025/12/30/tarifas-de-onibus-em-betim-ficam-mais-caras-a-partir-de-1-de-janeiro-de-2026", "periodo": "Desde 9/1/2026"},
   {"rotulo": "Correção do IPTU e das taxas", "valor": "5,08%", "detalhe": "Reajuste pela inflação dos tributos, das multas e dos preços cobrados pela Prefeitura.", "fonte": "Órgão Oficial de Betim", "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4188", "periodo": "A partir de 1º/1/2027"},
   {"rotulo": "Desconto no IPTU à vista", "valor": "10%", "detalhe": "Foi a regra de 2026 para casas e apartamentos; comércio, indústria e lote vago tiveram 5%. Sem desconto, até 8 parcelas.", "fonte": "Prefeitura de Betim", "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15240/prazo-para-pagamento-do-iptu-2026-em-cota-unica-e-ampliado-para-19-de-junho", "periodo": "IPTU 2026"},
@@ -14,6 +14,7 @@ const BOLSO = {
  ],
  "agenda": [
   {"data": "2026-12-31", "rotulo": "31 dez 2026", "evento": "Último dia para aderir ao Regulariza Betim, com até 60% de desconto em juros e multas de dívidas com a cidade.", "fonte": "Portal Agita", "url": "https://portalagita.com.br/regulariza-betim-oferece-descontos-de-ate-60-em-juros-e-multas-para-quitar-dividas-com-o-municipio/"},
+  {"data": "2027-01-01", "rotulo": "1º jan 2027", "evento": "Passagem das linhas diametrais e radiais de ônibus sobe de R$ 6,25 para R$ 6,75.", "fonte": "Órgão Oficial de Betim", "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4189"},
   {"data": "2027-01-01", "rotulo": "1º jan 2027", "evento": "IPTU, taxas e multas municipais sobem 5,08%.", "fonte": "Órgão Oficial de Betim", "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4188"},
   {"data": "2027-01-04", "rotulo": "4 jan 2027", "evento": "Bancos começam a aceitar o pagamento do IPVA 2027.", "fonte": "SEF-MG", "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/"},
   {"data": "2027-01-09", "rotulo": "9 jan 2027", "evento": "Ônibus metropolitanos, como os que vão para BH e Contagem, sobem 7,88%.", "fonte": "Diário do Transporte", "url": "https://diariodotransporte.com.br/2026/12/29/onibus-metropolitanos-da-grande-bh-terao-reajuste-de-788-em-janeiro-tarifa-chega-a-r-6735/"},
