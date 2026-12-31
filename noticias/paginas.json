@@ -285,14 +285,7 @@
    "data": "2026-10-02"
   },
   "previa": "1-1d4d293",
-  "fatos": [
-   {
-    "tipo": "agenda",
-    "data": "2027-01-01",
-    "texto": "Tiago Santana (PCdoB) assume a presidência da Câmara.",
-    "url": "https://www.otempobetim.com.br/politica/2026/10/2/nova-eleicao-da-mesa-diretora-da-camara-municipal-de-betim-confirma-tiago-santana-como-presidente"
-   }
-  ]
+  "fatos": []
  },
  {
   "endereco": "represa-fica-fechada-para-lazer-nas-festas",
@@ -1088,5 +1081,62 @@
    }
   ],
   "previa": "1-fsvvff"
+ },
+ {
+  "endereco": "nova-mesa-da-camara-toma-posse-amanha-as-19h",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Nova Mesa da Câmara toma posse amanhã, às 19h",
+   "resumo": "Tiago Santana (PCdoB) será o presidente. Alexandre da Paz (MDB) e Angela Maria (Republicanos) ficam na vice-presidência, e Ricardo Lana (PP) e Paulo Tekim (PL), nas secretarias.",
+   "angulo": "A chapa única teve 21 votos a 1 em outubro. A Mesa decide o que vai a votação e cuida do dinheiro da Câmara até o fim de 2028.",
+   "fonte": "O Tempo Betim",
+   "url": "https://www.otempobetim.com.br/politica/2026/12/31/camara-de-betim-realiza-posse-da-nova-mesa-diretora-para-o-bienio-2027-2028",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-01",
+    "texto": "Tiago Santana (PCdoB) e a nova Mesa Diretora tomam posse na Câmara, às 19h.",
+    "url": "https://www.otempobetim.com.br/politica/2026/12/31/camara-de-betim-realiza-posse-da-nova-mesa-diretora-para-o-bienio-2027-2028"
+   }
+  ],
+  "previa": "1-1ux4urs"
+ },
+ {
+  "endereco": "com-represas-cheias-comite-cobra-copasa-por-falta-de-agua",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Com represas cheias, comitê cobra Copasa por falta de água",
+   "resumo": "O comitê da bacia do Paraopeba pediu a volta imediata da água em Betim, Juatuba e Mateus Leme e um relatório em 48 horas. O Sistema Paraopeba estava com 81,7% do volume em 28 de dezembro.",
+   "angulo": "A Copasa atribui as falhas a um consumo cerca de 50% maior nos horários de pico, com o calor e as festas. Para o comitê, esse aumento era previsível.",
+   "fonte": "BHAZ",
+   "url": "https://bhaz.com.br/noticias/bh/com-reservatorios-cheios-comite-cobra-copasa-por-falta-de-agua-em-cidades-da-grande-bh/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-empq80"
+ },
+ {
+  "endereco": "ponto-de-entulho-da-avenida-renascer-e-desativado",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ponto de entulho da Avenida Renascer é desativado",
+   "resumo": "A Prefeitura retirou as caçambas porque o local recebia lixo doméstico e móveis velhos. A área terá passeio e cerca. Um mutirão com 17 caminhões esvazia os outros pontos de coleta da cidade.",
+   "angulo": "Entulho, poda, pneus e móveis podem ir para as unidades Itacolomi, São Luiz, Granja Verde e Campos Elíseos, só para moradores de Betim.",
+   "fonte": "Prefeitura de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15968/",
+   "data": "2026-12-31",
+   "img": "https://www.betim.mg.gov.br/fotos/e71ff6fe438b9d3f01e3b147b62ece71.jpg",
+   "credito": "Prefeitura de Betim"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-18g61p8"
  }
 ]
