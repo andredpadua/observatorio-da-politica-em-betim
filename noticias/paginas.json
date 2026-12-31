@@ -875,12 +875,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 7,2 milhões em compras, três quartos em obras",
-   "resumo": "Foram 24 licitações e contratações de 10/11 a 30/12. A maior é a requalificação da Rua do Rosário, no circuito turístico. A novidade é a compra emergencial de alimentos para famílias Warao.",
-   "porque": "O volume é pequeno para uma cidade com R$ 4 bilhões de orçamento. Seis processos não informam o valor.",
+   "resumo": "Foram 23 licitações e contratações de 11/11 a 31/12. A maior é a requalificação da Rua do Rosário, no circuito turístico.",
+   "porque": "O volume é pequeno para uma cidade com R$ 4 bilhões de orçamento. Cinco processos não informam o valor.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18715391000196",
    "docs": [],
-   "data": "2026-12-30"
+   "data": "2026-12-31"
   },
   "fatos": [],
   "previa": "1-2hsmvf"
@@ -944,5 +944,149 @@
    }
   ],
   "previa": "1-1jhcqee"
+ },
+ {
+  "endereco": "onibus-municipal-passa-de-r-6-25-para-r-6-75",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Ônibus municipal passa de R$ 6,25 para R$ 6,75",
+   "resumo": "O decreto vale a partir da meia-noite de hoje para amanhã. O preço é o mesmo no dinheiro e no Betim Card, e também no transporte escolar e no Vale Social.",
+   "angulo": "A alta é de 8%, acima da correção de 5,08% do IPTU. Quem usa dois ônibus por dia, 22 dias por mês, gastará R$ 22 a mais, em cálculo do observatório.",
+   "fonte": "Órgão Oficial de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4189#onibus",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-hbkmzg"
+ },
+ {
+  "endereco": "estacionamento-rotativo-digital-pode-ir-para-uma-empresa",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Estacionamento rotativo digital pode ir para uma empresa por 10 anos",
+   "resumo": "A Lei 8.311 autoriza a concessão por licitação, com mais dez anos de prorrogação. Quem parar sem ativar o tíquete poderá pagar uma tarifa depois do uso.",
+   "angulo": "Preço, ruas e horários ainda dependem de decreto. A multa continua só com a autoridade de trânsito.",
+   "fonte": "Órgão Oficial de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4189#rotativo",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-1na6y0v"
+ },
+ {
+  "endereco": "prefeitura-podera-remanejar-ate-30-do-orcamento-de-2027",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Prefeitura poderá remanejar até 30% do orçamento de 2027",
+   "resumo": "A Lei 8.324 fixa receita e despesa em R$ 4,2 bilhões. O texto deixa o prefeito abrir créditos suplementares até esse limite por conta própria.",
+   "angulo": "São cerca de R$ 1,26 bilhão, em cálculo do observatório. A Câmara recebe cópia dos decretos a cada dois meses.",
+   "fonte": "Órgão Oficial de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4189#orcamento",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-dt3ie1"
+ },
+ {
+  "endereco": "mercado-central-pode-receber-ate-r-2-5-milhoes-da-prefeitura",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Mercado Central pode receber até R$ 2,5 milhões da Prefeitura",
+   "resumo": "A Lei 8.312 permite ajudar a pagar a reforma, que ficará com a futura concessionária. A empresa pode ter até cinco anos de carência antes de repassar ao menos R$ 20 mil por mês e 2% da receita.",
+   "angulo": "O dinheiro só sai depois de cada etapa medida. A ajuda faz parte de acordo mediado pelo Ministério Público.",
+   "fonte": "Órgão Oficial de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4189#mercado",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-eu7z4d"
+ },
+ {
+  "endereco": "betim-define-regras-para-vender-dividas-que-tem-a-receber",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Betim define regras para vender dívidas que tem a receber",
+   "resumo": "O decreto regulamenta a venda, por licitação, do direito de receber impostos e outras dívidas de contribuintes, inclusive em atraso.",
+   "angulo": "A Prefeitura recebe antes, em troca de um preço que costuma ser menor que a dívida. O desconto aceito é o número a acompanhar.",
+   "fonte": "Órgão Oficial de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4189#creditos",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-1uisrgt"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-vai-ate-sabado-a-noite",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor vai até sábado à noite",
+   "resumo": "O Inmet prorrogou o aviso, que terminaria ontem, até as 23h59 de 2 de janeiro. A temperatura deve começar a cair no domingo, com a volta da chuva.",
+   "angulo": "O calor é perigoso para idosos, crianças e quem trabalha na rua. Tontura, náusea e dor de cabeça forte pedem atendimento.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-02",
+    "texto": "Fim previsto do alerta vermelho de calor, às 23h59.",
+    "url": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas"
+   }
+  ],
+  "previa": "1-5ho3hr"
+ },
+ {
+  "endereco": "rotativo-digital-o-que-a-lei-ja-define-e-o-que-falta",
+  "publicada": "2026-12-30",
+  "apuracao": {
+   "eixo": "Prefeitura",
+   "titulo": "Rotativo digital: o que a lei já define e o que falta",
+   "resumo": "A concessão pode durar 10 anos, prorrogáveis por mais 10. A lei cria a Tarifa de Pós-Utilização, para quem estaciona sem ativar o tíquete, e permite preços diferentes por zona, horário e tipo de veículo. O Município também pode operar o sistema por conta própria.",
+   "porque": "O valor sai por decreto, sem nova votação na Câmara. A lei isenta a cidade e a empresa de responsabilidade por furto ou dano ao veículo.",
+   "doc": "Lei 8.311/2026",
+   "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4189",
+   "docs": [],
+   "data": "2026-12-30"
+  },
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-01",
+    "texto": "Passagem dos ônibus municipais sobe de R$ 6,25 para R$ 6,75.",
+    "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4189"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Passagem a R$ 6,75",
+    "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4189"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Rotativo digital",
+    "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4189"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Reforma do Mercado Central",
+    "url": "https://www.betim.mg.gov.br/portal/diario-oficial/ver/4189"
+   }
+  ],
+  "previa": "1-fsvvff"
  }
 ]
