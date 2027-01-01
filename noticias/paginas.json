@@ -868,12 +868,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 7,2 milhões em compras, três quartos em obras",
-   "resumo": "Foram 23 licitações e contratações de 11/11 a 31/12. A maior é a requalificação da Rua do Rosário, no circuito turístico.",
+   "resumo": "Foram 23 licitações e contratações de 12/11 a 1º/1. A maior é a requalificação da Rua do Rosário, no circuito turístico.",
    "porque": "O volume é pequeno para uma cidade com R$ 4 bilhões de orçamento. Cinco processos não informam o valor.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18715391000196",
    "docs": [],
-   "data": "2026-12-31"
+   "data": "2027-01-01"
   },
   "fatos": [],
   "previa": "1-2hsmvf"
@@ -1138,5 +1138,117 @@
   "edicao_de": "2026-12-31",
   "fatos": [],
   "previa": "1-18g61p8"
+ },
+ {
+  "endereco": "funarbe-assume-a-cultura-no-lugar-da-secretaria",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Funarbe assume a cultura no lugar da secretaria",
+   "resumo": "O decreto 54.465 aprovou o estatuto da fundação, criada em 1987 e retomada por lei em setembro. Ela passa a cuidar do Fundo Municipal de Cultura, dos museus e do patrimônio.",
+   "angulo": "A fundação tem autonomia para gastar e contratar. O orçamento e os editais mostrarão se o dinheiro chega mais rápido aos artistas.",
+   "fonte": "Prefeitura de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15969/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-31",
+    "texto": "Funarbe no lugar da Secult",
+    "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15969/"
+   }
+  ],
+  "previa": "1-pgi62p"
+ },
+ {
+  "endereco": "taxi-tem-nova-tabela-com-bandeirada-de-r-5-40",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Táxi tem nova tabela, com bandeirada de R$ 5,40",
+   "resumo": "O quilômetro custa R$ 4,50 na bandeira 1 e R$ 5,40 na bandeira 2. A hora parada sai por R$ 39. O decreto foi publicado em 30/12.",
+   "angulo": "Hoje, feriado, vale a bandeira 2. Enquanto o taxímetro não for ajustado, o motorista deve mostrar a tabela oficial ao passageiro.",
+   "fonte": "O Tempo Betim",
+   "url": "https://www.otempobetim.com.br/cidades/2026/12/31/prefeitura-de-betim-reajusta-tarifas-de-taxi-bandeirada-passa-a-custar-r-5-40",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-31",
+    "texto": "Nova tabela do táxi",
+    "url": "https://www.otempobetim.com.br/cidades/2026/12/31/prefeitura-de-betim-reajusta-tarifas-de-taxi-bandeirada-passa-a-custar-r-5-40"
+   }
+  ],
+  "previa": "1-14un9m4"
+ },
+ {
+  "endereco": "onibus-de-betim-para-bh-passa-a-r-12-70-no-dia-9",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ônibus de Betim para BH passa a R$ 12,70 no dia 9",
+   "resumo": "A linha metropolitana custa hoje R$ 11,75. O reajuste é do governo do Estado. O ônibus municipal já está em R$ 6,75 desde a meia-noite.",
+   "angulo": "Quem vai e volta 22 dias por mês gastará R$ 41,80 a mais, em cálculo do observatório.",
+   "fonte": "O Tempo Betim",
+   "url": "https://www.otempobetim.com.br/cidades/2026/12/31/tarifa-do-transporte-coletivo-em-betim-sobe-para-r-6-75-a-partir-desta-sexta",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-d070qz"
+ },
+ {
+  "endereco": "volta-pela-fernao-dias-tem-faixa-fechada-em-camanducaia",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Volta pela Fernão Dias tem faixa fechada em Camanducaia",
+   "resumo": "O km 919 da BR-381, no Sul de Minas, funciona em uma só faixa por causa de obras da concessionária. A interdição vem de outubro, e a Polícia Rodoviária Federal fala em três a quatro meses até a liberação.",
+   "angulo": "Quem volta de São Paulo neste domingo deve contar com lentidão no trecho.",
+   "fonte": "Itatiaia",
+   "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/reveillon-prf-alerta-para-interdicoes-e-restricoes-em-tres-rodovias-federais-de-mg-veja-trechos/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-1586gsd"
+ },
+ {
+  "endereco": "betim-pode-chegar-a-35c-hoje-com-ar-muito-seco",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Betim pode chegar a 35°C hoje, com ar muito seco",
+   "resumo": "A umidade pode cair a 20% à tarde. O alerta vermelho de calor do Inmet termina amanhã à noite, e há previsão de chuva na região metropolitana no domingo.",
+   "angulo": "Evite exercício ao ar livre à tarde e ofereça água a crianças e idosos.",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/gerais/2027/01/7561976-fervente-grande-belo-horizonte-pode-chegar-a-36-c-no-primeiro-dia-de-2027.html",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-b0ex9a"
+ },
+ {
+  "endereco": "reinado-da-colonia-santa-isabel-tem-plano-ate-2029",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Reinado da Colônia Santa Isabel tem plano até 2029",
+   "resumo": "A Prefeitura definiu 12 frentes de trabalho, como compra de instrumentos, roupas para a festa e manutenção dos espaços. Em 2029, o registro de patrimônio será reavaliado.",
+   "angulo": "A Prefeitura não informou quanto pretende gastar.",
+   "fonte": "Prefeitura de Betim",
+   "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15967/",
+   "data": "2026-12-31",
+   "img": "https://www.betim.mg.gov.br/fotos/5d125cdc215dbc0a8ba45acbf6467731.jpg",
+   "credito": "Prefeitura de Betim"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-1b2i3wa"
  }
 ]
