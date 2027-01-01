@@ -1231,7 +1231,8 @@
   },
   "edicao_de": "2027-01-01",
   "fatos": [],
-  "previa": "1-b0ex9a"
+  "previa": "1-b0ex9a",
+  "retirada": "auto"
  },
  {
   "endereco": "reinado-da-colonia-santa-isabel-tem-plano-ate-2029",
@@ -1250,5 +1251,37 @@
   "edicao_de": "2027-01-01",
   "fatos": [],
   "previa": "1-1b2i3wa"
+ },
+ {
+  "endereco": "lei-preve-onibus-metropolitano-de-graca-aos-domingos",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Lei prevê ônibus metropolitano de graça aos domingos",
+   "resumo": "A Lei 26.146, assinada pelo governador Mateus Simões (PSD), vale para as linhas entre cidades da Grande BH, aos domingos e feriados nacionais. Também cria passe livre para estudantes da rede estadual e universitários de baixa renda que estudam em outro município.",
+   "angulo": "A passagem continua sendo cobrada. Falta regulamentar a lei, e o orçamento do Estado para 2027 não prevê o gasto. As linhas que rodam só dentro de Betim, a R$ 6,75, ficam de fora.",
+   "fonte": "Diário do Transporte",
+   "url": "https://diariodotransporte.com.br/2026/12/31/minas-gerais-sanciona-tarifa-zero-aos-domingos-e-feriados-e-passe-livre-estudantil-nos-transportes-metropolitanos/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-1w5u186"
+ },
+ {
+  "endereco": "calor-de-ate-35c-continua-ate-terca-em-betim",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Calor de até 35°C continua até terça em Betim",
+   "resumo": "O Inmet prevê máxima de 34°C no sábado e no domingo e de 35°C na segunda, com pancadas isoladas de chuva. Hoje a umidade pode cair a 20%.",
+   "angulo": "Evite exercício ao ar livre à tarde e ofereça água a crianças e idosos.",
+   "fonte": "O Tempo Betim",
+   "url": "https://www.otempobetim.com.br/cidades/2027/1/1/primeira-semana-de-2027-deve-repetir-o-calorao-do-fim-do-ano-passado-em-betim",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-1le6gnf"
  }
 ]
