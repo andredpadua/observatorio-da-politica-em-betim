@@ -868,12 +868,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 7,2 milhões em compras, três quartos em obras",
-   "resumo": "Foram 23 licitações e contratações de 12/11 a 1º/1. A maior é a requalificação da Rua do Rosário, no circuito turístico.",
+   "resumo": "Foram 23 licitações e contratações de 13/11 a 2/1. A maior é a requalificação da Rua do Rosário, no circuito turístico.",
    "porque": "O volume é pequeno para uma cidade com R$ 4 bilhões de orçamento. Cinco processos não informam o valor.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18715391000196",
    "docs": [],
-   "data": "2027-01-01"
+   "data": "2027-01-02"
   },
   "fatos": [],
   "previa": "1-2hsmvf"
@@ -1283,5 +1283,76 @@
   "edicao_de": "2027-01-01",
   "fatos": [],
   "previa": "1-1le6gnf"
+ },
+ {
+  "endereco": "tiago-santana-assume-e-propoe-onibus-gratis-no-fim-de-semana",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Tiago Santana assume e propõe ônibus grátis no fim de semana",
+   "resumo": "O novo presidente da Câmara também defende passe livre para estudantes. Ele comanda a Casa em 2027 e 2028 no lugar de Leo Contador (União).",
+   "angulo": "É proposta, sem projeto votado nem custo divulgado. A passagem municipal subiu de R$ 6,25 para R$ 6,75 no mesmo dia da posse.",
+   "fonte": "O Tempo Betim",
+   "url": "https://www.otempobetim.com.br/politica/2027/1/1/tiago-santana-assume-camara-de-betim-com-divida-previdenciaria-e-transporte-entre-as-prioridades",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-13ke4up"
+ },
+ {
+  "endereco": "divida-da-previdencia-vira-prioridade-do-novo-comando",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Dívida da previdência vira prioridade do novo comando",
+   "resumo": "Santana quer resolver com a Prefeitura a dívida com o Ipremb, instituto que paga a aposentadoria dos servidores. Ele promete ainda ampliar o Câmara na Rua, as audiências públicas e a Ouvidoria da Mulher.",
+   "angulo": "O prefeito Heron Guimarães (União) anunciou em dezembro a redução de três dos seis parcelamentos, sem dizer os valores.",
+   "fonte": "O Tempo Betim",
+   "url": "https://www.otempobetim.com.br/politica/2027/1/1/tiago-santana-assume-camara-de-betim-com-divida-previdenciaria-e-transporte-entre-as-prioridades#previdencia",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-1nlkuh7"
+ },
+ {
+  "endereco": "reforco-de-agua-no-marimba-fica-para-agosto",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Reforço de água no Marimbá fica para agosto",
+   "resumo": "A Copasa vai ampliar o bombeamento que atende o bairro, como parte das obras de 2027 para áreas com falhas no abastecimento.",
+   "angulo": "O custo não foi informado. O comitê da bacia do Paraopeba cobrou da empresa a volta imediata da água em Betim.",
+   "fonte": "Copasa",
+   "url": "https://news.copasa.com.br/copasa-intensifica-acoes-para-melhorar-o-abastecimento-na-rmbh-e-preve-obras-em-areas-criticas-ao-longo-de-2027-2/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-3hzwea"
+ },
+ {
+  "endereco": "fernao-dias-tem-pico-de-volta-amanha-das-8h-as-17h",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Fernão Dias tem pico de volta amanhã, das 8h às 17h",
+   "resumo": "A concessionária também espera estrada cheia na segunda, das 6h às 17h. Obras que fecham faixa param nos horários de maior movimento.",
+   "angulo": "O pico coincide com a volta ao trabalho na segunda. O telefone da concessionária é 0800 283 0381.",
+   "fonte": "Lavras 24 Horas",
+   "url": "https://lavras24horas.com.br/portal/fernao-dias-deve-receber-mais-de-1-5-milhao-de-veiculos-no-ano-novo/",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-03",
+    "texto": "Pico da volta do feriado na Fernão Dias, das 8h às 17h. Na segunda, das 6h às 17h.",
+    "url": "https://lavras24horas.com.br/portal/fernao-dias-deve-receber-mais-de-1-5-milhao-de-veiculos-no-ano-novo/"
+   }
+  ],
+  "previa": "1-1fxn2e0"
  }
 ]
